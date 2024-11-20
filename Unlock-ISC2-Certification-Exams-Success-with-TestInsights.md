@@ -26,9 +26,13 @@ This platform offers a variety of question including multiple-choice, ensuring 
 **Question:** What is the primary purpose of a risk assessment in an organization?
 
 A) To identify and mitigate risks
+
 B) To eliminate all risks
+
 C) To comply with legal requirements
+
 D) To ensure zero system downtime
+
 Answer: A
 
 **Achieve Your ISC2 Certification Goals**
